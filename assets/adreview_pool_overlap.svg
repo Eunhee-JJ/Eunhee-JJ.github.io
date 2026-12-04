@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 162" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="14">
+<rect width="640" height="162" fill="#fff"/><text x="20" y="28" font-size="15" font-weight="700" fill="#222">정답 210쌍이 어느 검색에서 나왔는지</text>
+<text x="20" y="66" fill="#333">뜻 검색(임베딩)에서만</text><rect x="230" y="53" width="310" height="18" fill="#eef0f2"/><rect x="230" y="53" width="263.5" height="18" fill="#2f5fb3"/><text x="620" y="66" text-anchor="end" fill="#222" font-weight="700">102</text>
+<text x="20" y="100" fill="#333">두 검색 모두</text><rect x="230" y="87" width="310" height="18" fill="#eef0f2"/><rect x="230" y="87" width="155.0" height="18" fill="#9aa5ae"/><text x="620" y="100" text-anchor="end" fill="#222" font-weight="400">60</text>
+<text x="20" y="134" fill="#333">글자 검색(pg_trgm)에서만</text><rect x="230" y="121" width="310" height="18" fill="#eef0f2"/><rect x="230" y="121" width="124.0" height="18" fill="#9aa5ae"/><text x="620" y="134" text-anchor="end" fill="#222" font-weight="400">48</text>
+</svg>
