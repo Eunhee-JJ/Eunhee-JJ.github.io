@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="14">
-<rect width="640" height="230" fill="#fff"/><text x="20" y="28" font-size="15" font-weight="700" fill="#222">검색 방식별 nDCG@10 (테스트용 폴라 설명 300건, 검색어 25개)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 264" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="14">
+<rect width="640" height="264" fill="#fff"/><text x="20" y="28" font-size="15" font-weight="700" fill="#222">검색 방식별 nDCG@10 (테스트용 폴라 설명 300건, 검색어 25개)</text>
 <text x="20" y="66" fill="#333">이전 운영 방식 (단어 겹침)</text><rect x="230" y="53" width="310" height="18" fill="#eef0f2"/><rect x="230" y="53" width="181.7" height="18" fill="#9aa5ae"/><text x="620" y="66" text-anchor="end" fill="#222" font-weight="400">0.586</text>
 <text x="20" y="100" fill="#333">BM25 (현재 운영)</text><rect x="230" y="87" width="310" height="18" fill="#eef0f2"/><rect x="230" y="87" width="207.1" height="18" fill="#2f5fb3"/><text x="620" y="100" text-anchor="end" fill="#222" font-weight="700">0.668</text>
 <text x="20" y="134" fill="#333">임베딩</text><rect x="230" y="121" width="310" height="18" fill="#eef0f2"/><rect x="230" y="121" width="192.8" height="18" fill="#9aa5ae"/><text x="620" y="134" text-anchor="end" fill="#222" font-weight="400">0.622</text>
 <text x="20" y="168" fill="#333">임베딩 + 재랭킹</text><rect x="230" y="155" width="310" height="18" fill="#eef0f2"/><rect x="230" y="155" width="233.7" height="18" fill="#9aa5ae"/><text x="620" y="168" text-anchor="end" fill="#222" font-weight="400">0.754</text>
-<text x="20" y="202" fill="#333">BM25 + 임베딩 + 재랭킹</text><rect x="230" y="189" width="310" height="18" fill="#eef0f2"/><rect x="230" y="189" width="238.1" height="18" fill="#9aa5ae"/><text x="620" y="202" text-anchor="end" fill="#222" font-weight="400">0.768</text>
+<text x="20" y="202" fill="#333">BM25 + 임베딩</text><rect x="230" y="189" width="310" height="18" fill="#eef0f2"/><rect x="230" y="189" width="211.4" height="18" fill="#9aa5ae"/><text x="620" y="202" text-anchor="end" fill="#222" font-weight="400">0.682</text>
+<text x="20" y="236" fill="#333">BM25 + 임베딩 + 재랭킹</text><rect x="230" y="223" width="310" height="18" fill="#eef0f2"/><rect x="230" y="223" width="238.1" height="18" fill="#9aa5ae"/><text x="620" y="236" text-anchor="end" fill="#222" font-weight="400">0.768</text>
 </svg>
