@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 162" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="14">
-<rect width="640" height="162" fill="#fff"/><text x="20" y="28" font-size="15" font-weight="700" fill="#222">규정 질문의 원시 검색 점수와 기준값</text>
-<text x="20" y="66" fill="#333">취소 규정 문서 (정답)</text><rect x="230" y="53" width="310" height="18" fill="#eef0f2"/><rect x="230" y="53" width="193.1" height="18" fill="#2f5fb3"/><text x="620" y="66" text-anchor="end" fill="#222" font-weight="700">0.623</text>
-<text x="20" y="100" fill="#333">기준값</text><rect x="230" y="87" width="310" height="18" fill="#eef0f2"/><rect x="230" y="87" width="139.5" height="18" fill="#9aa5ae"/><text x="620" y="100" text-anchor="end" fill="#222" font-weight="400">0.45</text>
-<text x="20" y="134" fill="#333">입장 규정 문서 (관련 없음)</text><rect x="230" y="121" width="310" height="18" fill="#eef0f2"/><rect x="230" y="121" width="127.4" height="18" fill="#9aa5ae"/><text x="620" y="134" text-anchor="end" fill="#222" font-weight="400">0.411</text>
-</svg>
